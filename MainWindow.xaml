@@ -24,22 +24,22 @@
             <RowDefinition/>
 
         </Grid.RowDefinitions>
-        <TextBlock Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Column="1"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Column="2"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Column="3"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="1"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="1" Grid.Column="1"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="1" Grid.Column="2"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="1" Grid.Column="3"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="2"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="2" Grid.Column="1"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="2" Grid.Column="2"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="2" Grid.Column="3"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="3"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="3" Grid.Column="1"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="3" Grid.Column="2"><Run Language="pt-br" Text="?"/></TextBlock>
-        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Width="18" FontSize="16" Grid.Row="3" Grid.Column="3"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Column="1" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Column="2" MouseDown ="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Column="3" MouseDown ="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="1" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="1" Grid.Column="1" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="1" Grid.Column="2" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?" /></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="1" Grid.Column="3" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?" /></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="2" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="2" Grid.Column="1" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="2" Grid.Column="2" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="2" Grid.Column="3" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="3" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="3" Grid.Column="1" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="3" Grid.Column="2" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"  FontSize="36" Grid.Row="3" Grid.Column="3" MouseDown="TextBlock_MouseDown"><Run Language="pt-br" Text="?"/></TextBlock>
 
 
 
